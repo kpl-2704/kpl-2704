@@ -99,7 +99,9 @@ const kapil = {
 </table>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kpl-2704&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub trophies"/>
+  <a href="https://github.com/kpl-2704?tab=achievements"><img src="https://img.shields.io/badge/Pull%20Shark-x2-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark x2"/></a>
+  <a href="https://github.com/kpl-2704?tab=achievements"><img src="https://img.shields.io/badge/YOLO-unlocked-a855f7?style=for-the-badge&logo=github&logoColor=white" alt="YOLO achievement"/></a>
+  <img src="https://img.shields.io/badge/Hackathon-Finalist%202024-f59e0b?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API Hackathon Finalist"/>
 </p>
 
 <!-- ============ IMPACT ============ -->
@@ -145,10 +147,6 @@ const kapil = {
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kpl-2704&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kpl-2704&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kpl-2704&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
 </p>
 
 <p align="center">
