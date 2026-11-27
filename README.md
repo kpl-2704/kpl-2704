@@ -19,8 +19,6 @@
 <!-- ============ ABOUT ============ -->
 ## 🧑‍💻 About me
 
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=kpl-2704&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" width="420"/>
-
 ```ts
 const kapil = {
   role: "Senior Software Developer, Frontend",
@@ -38,7 +36,6 @@ const kapil = {
 - 📊 I built a **real-time incentive dashboard** used by **5,000+ users** across **20+ enterprises**
 - 💬 Ask me about React performance, accessibility and frontend architecture
 
-<br clear="right"/>
 
 <!-- ============ SKILLS ============ -->
 ## 🛠️ Tech stack
@@ -145,8 +142,11 @@ const kapil = {
 ## 📊 GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=kpl-2704&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=kpl-2704&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" height="165"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kpl-2704&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" height="165"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kpl-2704&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
 </p>
 
 <p align="center">
